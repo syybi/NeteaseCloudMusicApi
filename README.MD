@@ -22,7 +22,7 @@
 
 ## 环境要求
 
-需要 NodeJS 18+ 环境
+需要 NodeJS 20+ 环境
 
 ## 安装
 
@@ -138,7 +138,7 @@ v4.0.8 加入了 Vercel 配置文件,可以直接在 Vercel 下部署了,不需�
 ```
 #!/bin/bash
 export PORT=9000
-/var/lang/node16/bin/node app.js
+/var/lang/node20/bin/node app.js
 ```
 
 7. 点击`完成`,等待部署完成,点击`资源列表`的 `API网关` 里的 `URL`,正常情况会打开文档地址,点击文档`例子`可查看接口调用效果
